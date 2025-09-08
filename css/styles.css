@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    font-size: 16px;
+    font-family: "Outfit", sans-serif;
+
+    --White: hsl(0, 0%, 100%);
+
+    --Stone-100: hsl(30, 54%, 90%);
+    --Stone-150: hsl(30, 18%, 87%);
+    --Stone-600: hsl(30, 10%, 34%);
+    --Stone-900: hsl(24, 5%, 18%);
+
+    --Brown-800: hsl(14, 45%, 36%);
+
+    --Rose-800: hsl(332, 51%, 32%);
+    --Rose-50: hsl(330, 100%, 98%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Young Serif", serif;
+}
+
+.line {
+    width: 80%;
+    height: 1px;
+    background-color: var(--Stone-150);
+    margin: 0 auto 24px auto
+}
+
+body {
+    background-color: var(--Stone-100);
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.container {
+    width: 100%;
+    background-color: var(--White);
+}
+
+.recipe-image {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 2.3rem;
+    margin: 0 40px 40px 24px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0 40px 24px 24px;
+    color: var(--Brown-800);
+}
+
+p {
+    margin: 24px 40px;
+    color: var(--Stone-600);
+}
+
+.prep-time {
+    background-color: var(--Rose-50);
+    padding: 24px 18px;
+    margin: 0 24px 40px 24px;
+    border-radius: 8px;
+}
+
+.prep-time h3 {
+    color: var(--Rose-800);
+    margin-bottom: 16px;
+}
+
+.prep-time li {
+    color: var(--Stone-600)
+}
+
+.ingredients {
+    margin: 0 24px 40px 24px;
+}
+
+.ingredients li {
+    margin: 12px 12px 12px 24px;
+    color: var(--Stone-600);
+    text-align: start;
+    padding: 0 8px;
+}
+
+.instructions {
+    margin: 0 24px 40px 24px;
+}
+
+.instructions li {
+    margin: 12px 12px 12px 24px;
+    padding: 0 8px;
+}
+
+.instructions li::marker {
+    color: var(--Brown-800);
+}
+
+.nutrition {
+    display: flex;
+    flex-flow: row wrap;
+    margin: 0 24px 40px 24px;
+}
+
+.nutrition p {
+    width: 33.33%;
+    text-align: flex-start;
+    margin: 0 24px 0 24px;
+}
+
+.nutrition .info {
+    color: var(--Brown-800);
+    font-weight: 700;
+}
+
+.nutrition .info:last-of-type {
+    margin-bottom: 24px;
+}
+
+@media screen and (min-width: 375px){
+    .container {
+        max-width: 40vw;
+        margin: 20% auto;
+        border-radius: 10px;
+    }
+
+    .recipe-image {
+        margin: 24px;
+        width: calc(40vw - 48px);
+        border-radius: 10px;
+    }
+
+
+}
